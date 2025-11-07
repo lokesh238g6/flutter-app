@@ -1,0 +1,9 @@
+/.dart_tool/
+/.idea/
+/build/
+/.vscode/
+.packages
+pubspec.lock
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+assets/config.json
